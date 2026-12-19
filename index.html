@@ -199,7 +199,7 @@ nav ul a:hover{text-decoration:underline wavy var(--red)}
 <style>
 #gallery .rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 18px;margin-top:20px}
 #gallery figure{flex:0 0 clamp(200px,26vw,280px);scroll-snap-align:start;margin:0}
-#gallery figure img{border:3px solid var(--line);border-radius:14px;aspect-ratio:2/3;object-fit:cover;width:100%;background:#fff}
+#gallery figure img{border:3px solid var(--line);border-radius:14px;aspect-ratio:3/4;object-fit:cover;width:100%;background:#fff}
 #gallery figcaption{font-weight:800;margin-top:8px;font-size:15px}
 #gallery .head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap}
 #gallery .arrows{display:flex;gap:10px}
@@ -355,6 +355,7 @@ const steps=[
 $('steps').innerHTML=steps.map((s,k)=>`<div class="step"><span class="n" style="background:${s.c}">${ar(k+1)}</span><h3>${s.t}</h3><p>${s.d}</p></div>`).join('');
 
 const pics=[
+ ['nadine','غلاف: نادين والأميرات والقصور'],['nour','غلاف: نور والأميرات والقصور'],['teemo','غلاف: تيمو في الفضاء'],['ibrahim','غلاف: إبراهيم لاعب كرة قدم'],['malek2','غلاف: مالك وألعاب الرياضة'],
  ['hamoudi','غلاف: حمودي في عالم البحار'],['rahim','غلاف: رحيم البطل'],['batota','غلاف: بطوطة تحت البحر'],['malek','غلاف: مالك بطل الملاعب'],
  ['d1','يوميات داليا: الغلاف'],['d4','يوميات داليا: صفحة الخريطة'],['d10','يوميات داليا: نهاية المغامرة'],
  ['c1','لوّن صورتك: غلاف داليا'],['c3','لوّن صورتك: صفحة من صورها'],['c9','لوّن صورتك: صورة مع العيلة']
